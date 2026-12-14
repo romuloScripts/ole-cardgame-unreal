@@ -1,7 +1,4 @@
-﻿// Fill out your copyright notice in the Description page of Project Settings.
-
-
-#include "MulliganPhase.h"
+﻿#include "MulliganPhase.h"
 #include "Card.h"
 #include "MatchHUDBase.h"
 

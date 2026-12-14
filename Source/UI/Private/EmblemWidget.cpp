@@ -1,7 +1,4 @@
-﻿// Fill out your copyright notice in the Description page of Project Settings.
-
-
-#include "EmblemWidget.h"
+﻿#include "EmblemWidget.h"
 
 #include "ColorPreset.h"
 #include "EmblemPreset.h"

@@ -1,7 +1,4 @@
-﻿// Fill out your copyright notice in the Description page of Project Settings.
-
-
-#include "MatchHUD.h"
+﻿#include "MatchHUD.h"
 #include "Card.h"
 #include "CardContainer.h"
 #include "CardFunctionLibrary.h"

@@ -1,6 +1,3 @@
-// Fill out your copyright notice in the Description page of Project Settings.
-
-
 #include "BoardFunctionLibrary.h"
 #include "CardFunctionLibrary.h"
 #include "DeckFunctionLibrary.h"

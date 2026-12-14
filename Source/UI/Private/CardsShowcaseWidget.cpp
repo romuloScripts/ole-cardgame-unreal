@@ -1,7 +1,4 @@
-﻿// Fill out your copyright notice in the Description page of Project Settings.
-
-
-#include "CardsShowcaseWidget.h"
+﻿#include "CardsShowcaseWidget.h"
 
 #include "CardFilterWidget.h"
 #include "SelectionController.h"

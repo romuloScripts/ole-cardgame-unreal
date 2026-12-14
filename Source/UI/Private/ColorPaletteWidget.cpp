@@ -1,7 +1,4 @@
-﻿// Fill out your copyright notice in the Description page of Project Settings.
-
-
-#include "ColorPaletteWidget.h"
+﻿#include "ColorPaletteWidget.h"
 #include "ColorPreset.h"
 
 void UColorPaletteWidget::UpdateColor(UColorPreset* NewColorPreset)

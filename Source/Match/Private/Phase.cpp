@@ -1,7 +1,4 @@
-﻿// Fill out your copyright notice in the Description page of Project Settings.
-
-
-#include "Phase.h"
+﻿#include "Phase.h"
 
 void UPhase::OnBegin(const FGameContext& Context)
 {

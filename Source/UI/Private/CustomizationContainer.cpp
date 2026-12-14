@@ -1,7 +1,4 @@
-﻿// Fill out your copyright notice in the Description page of Project Settings.
-
-
-#include "CustomizationContainer.h"
+﻿#include "CustomizationContainer.h"
 
 #include "ColorContainer.h"
 #include "Blueprint/WidgetTree.h"

@@ -1,7 +1,4 @@
-﻿// Fill out your copyright notice in the Description page of Project Settings.
-
-
-#include "BoardSelectorBase.h"
+﻿#include "BoardSelectorBase.h"
 #include "ArrowActor.h"
 #include "Board.h"
 #include "BoardFunctionLibrary.h"

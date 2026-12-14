@@ -1,7 +1,4 @@
-﻿// Fill out your copyright notice in the Description page of Project Settings.
-
-
-#include "WidgetComponentCustomCollision.h"
+﻿#include "WidgetComponentCustomCollision.h"
 
 FCollisionShape UWidgetComponentCustomCollision::GetCollisionShape(float Inflation) const
 {

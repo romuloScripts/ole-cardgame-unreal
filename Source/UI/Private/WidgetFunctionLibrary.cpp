@@ -1,6 +1,3 @@
-// Fill out your copyright notice in the Description page of Project Settings.
-
-
 #include "WidgetFunctionLibrary.h"
 #include "Components/Button.h"
 #include "Components/UniformGridPanel.h"

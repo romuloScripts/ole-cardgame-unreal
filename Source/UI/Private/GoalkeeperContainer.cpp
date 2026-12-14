@@ -1,7 +1,4 @@
-﻿// Fill out your copyright notice in the Description page of Project Settings.
-
-
-#include "GoalkeeperContainer.h"
+﻿#include "GoalkeeperContainer.h"
 
 #include "Blueprint/WidgetTree.h"
 

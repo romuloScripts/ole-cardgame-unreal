@@ -1,7 +1,4 @@
-﻿// Fill out your copyright notice in the Description page of Project Settings.
-
-
-#include "BattlePhase.h"
+﻿#include "BattlePhase.h"
 #include "Board.h"
 #include "BoardFunctionLibrary.h"
 #include "RulesFunctionLibrary.h"

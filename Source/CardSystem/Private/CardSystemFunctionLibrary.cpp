@@ -1,6 +1,4 @@
-﻿// Fill out your copyright notice in the Description page of Project Settings.
-
-#include "CardSystemFunctionLibrary.h"
+﻿#include "CardSystemFunctionLibrary.h"
 #include "CardAbility.h"
 #include "CardDropTargetInfo.h"
 #include "CardPreset.h"
