@@ -1,7 +1,4 @@
-﻿// Fill out your copyright notice in the Description page of Project Settings.
-
-
-#include "DataFunctionLibrary.h"
+﻿#include "DataFunctionLibrary.h"
 #include "CardPreset.h"
 #include "ObjectLibrarySubsystem.h"
 #include "UserPreset.h"

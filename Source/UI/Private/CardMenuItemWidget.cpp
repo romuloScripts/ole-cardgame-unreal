@@ -1,7 +1,4 @@
-﻿// Fill out your copyright notice in the Description page of Project Settings.
-
-
-#include "CardMenuItemWidget.h"
+﻿#include "CardMenuItemWidget.h"
 #include "DeckStructs.h"
 #include "CardPreset.h"
 

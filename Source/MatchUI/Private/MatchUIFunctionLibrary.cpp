@@ -1,7 +1,4 @@
-﻿// Fill out your copyright notice in the Description page of Project Settings.
-
-
-#include "MatchUIFunctionLibrary.h"
+﻿#include "MatchUIFunctionLibrary.h"
 #include "MatchHUD.h"
 #include "MatchPlayerController.h"
 #include "Kismet/GameplayStatics.h"

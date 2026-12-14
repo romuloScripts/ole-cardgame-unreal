@@ -1,7 +1,4 @@
-﻿// Fill out your copyright notice in the Description page of Project Settings.
-
-
-#include "MatchHUDBase.h"
+﻿#include "MatchHUDBase.h"
 #include "UserStatusStructs.h"
 #include "Net/UnrealNetwork.h"
 

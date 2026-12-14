@@ -1,7 +1,4 @@
-﻿// Fill out your copyright notice in the Description page of Project Settings.
-
-
-#include "DrawCardTargetWidget.h"
+﻿#include "DrawCardTargetWidget.h"
 #include "BoardFunctionLibrary.h"
 #include "MatchPlayerState.h"
 #include "WidgetFunctionLibrary.h"

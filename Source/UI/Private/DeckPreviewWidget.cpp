@@ -1,7 +1,4 @@
-﻿// Fill out your copyright notice in the Description page of Project Settings.
-
-
-#include "DeckPreviewWidget.h"
+﻿#include "DeckPreviewWidget.h"
 #include "DeckFunctionLibrary.h"
 #include "WidgetFunctionLibrary.h"
 #include "IconsPreset.h"

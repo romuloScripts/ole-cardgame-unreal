@@ -1,5 +1,4 @@
-﻿// Fill out your copyright notice in the Description page of Project Settings.
-#include "TurnButtonWidget.h"
+﻿#include "TurnButtonWidget.h"
 #include "MatchGameState.h"
 #include "Components/Button.h"
 

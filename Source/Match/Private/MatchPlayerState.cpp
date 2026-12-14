@@ -1,6 +1,3 @@
-// Fill out your copyright notice in the Description page of Project Settings.
-
-
 #include "MatchPlayerState.h"
 #include "MatchGameMode.h"
 #include "Engine/ActorChannel.h"

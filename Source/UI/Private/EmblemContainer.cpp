@@ -1,7 +1,4 @@
-﻿// Fill out your copyright notice in the Description page of Project Settings.
-
-
-#include "EmblemContainer.h"
+﻿#include "EmblemContainer.h"
 #include "EmblemPreset.h"
 #include "Blueprint/WidgetTree.h"
 

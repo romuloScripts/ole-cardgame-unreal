@@ -1,7 +1,4 @@
-﻿// Fill out your copyright notice in the Description page of Project Settings.
-
-
-#include "CardBadgeWidget.h"
+﻿#include "CardBadgeWidget.h"
 
 #include "CardPreset.h"
 #include "ColorPreset.h"

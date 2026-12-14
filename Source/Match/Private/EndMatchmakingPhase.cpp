@@ -1,7 +1,4 @@
-﻿// Fill out your copyright notice in the Description page of Project Settings.
-
-
-#include "EndMatchmakingPhase.h"
+﻿#include "EndMatchmakingPhase.h"
 
 void UEndMatchmakingPhase::OnBegin(const FGameContext& Context)
 {

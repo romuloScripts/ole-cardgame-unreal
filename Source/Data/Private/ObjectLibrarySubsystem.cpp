@@ -1,7 +1,4 @@
-﻿// Fill out your copyright notice in the Description page of Project Settings.
-
-
-#include "ObjectLibrarySubsystem.h"
+﻿#include "ObjectLibrarySubsystem.h"
 
 void UObjectLibrarySubsystem::LoadObjectLibrary(const FString& Path, TArray<UObject*>& Assets)
 {

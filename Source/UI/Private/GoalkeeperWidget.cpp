@@ -1,7 +1,4 @@
-﻿// Fill out your copyright notice in the Description page of Project Settings.
-
-
-#include "GoalkeeperWidget.h"
+﻿#include "GoalkeeperWidget.h"
 
 #include "ColorPreset.h"
 #include "GoalkeeperPreset.h"

@@ -1,7 +1,4 @@
-﻿// Fill out your copyright notice in the Description page of Project Settings.
-
-
-#include "AddStatEffect.h"
+﻿#include "AddStatEffect.h"
 #include "StatComponent.h"
 
 void UAddStatEffect::NativeApplyEffect(UObject* DropTarget, UObject* TriggerTarget)
